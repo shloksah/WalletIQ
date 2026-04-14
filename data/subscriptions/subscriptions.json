@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sub_appletv",
+    "name": "Apple TV+",
+    "provider": "Apple",
+    "monthly_cost": 9.99,
+    "category": "streaming",
+    "usage_hours_per_month": 8.0,
+    "overlaps_with": []
+  },
+  {
+    "id": "sub_netflix",
+    "name": "Netflix Standard",
+    "provider": "Netflix",
+    "monthly_cost": 15.49,
+    "category": "streaming",
+    "usage_hours_per_month": 20.0,
+    "overlaps_with": ["sub_hulu"]
+  },
+  {
+    "id": "sub_hulu",
+    "name": "Hulu (No Ads)",
+    "provider": "Hulu",
+    "monthly_cost": 17.99,
+    "category": "streaming",
+    "usage_hours_per_month": 3.0,
+    "overlaps_with": ["sub_netflix"]
+  }
+]

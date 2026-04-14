@@ -1,0 +1,17 @@
+[
+  {"id": "txn_001", "date": "2026-01-05", "merchant": "Costco", "amount": 245.30, "category": "groceries", "card_id": "abcp"},
+  {"id": "txn_002", "date": "2026-01-08", "merchant": "Shell Gas", "amount": 52.00, "category": "gas", "card_id": "cff"},
+  {"id": "txn_003", "date": "2026-01-12", "merchant": "United Airlines", "amount": 380.00, "category": "travel", "card_id": "csp"},
+  {"id": "txn_004", "date": "2026-01-15", "merchant": "Chipotle", "amount": 14.50, "category": "dining", "card_id": "csp"},
+  {"id": "txn_005", "date": "2026-01-20", "merchant": "Amazon", "amount": 89.99, "category": "online_shopping", "card_id": "csp"},
+  {"id": "txn_006", "date": "2026-01-25", "merchant": "Costco Gas", "amount": 48.00, "category": "gas", "card_id": "cff"},
+  {"id": "txn_007", "date": "2026-02-01", "merchant": "Costco", "amount": 310.50, "category": "groceries", "card_id": "abcp"},
+  {"id": "txn_008", "date": "2026-02-05", "merchant": "Netflix", "amount": 15.49, "category": "streaming", "card_id": "abcp"},
+  {"id": "txn_009", "date": "2026-02-10", "merchant": "Olive Garden", "amount": 62.00, "category": "dining", "card_id": "csp"},
+  {"id": "txn_010", "date": "2026-02-14", "merchant": "United Airlines", "amount": 420.00, "category": "travel", "card_id": "csp"},
+  {"id": "txn_011", "date": "2026-02-18", "merchant": "Walgreens", "amount": 28.50, "category": "drugstores", "card_id": "cff"},
+  {"id": "txn_012", "date": "2026-02-22", "merchant": "Apple TV+", "amount": 9.99, "category": "streaming", "card_id": "abcp"},
+  {"id": "txn_013", "date": "2026-03-01", "merchant": "Costco", "amount": 275.00, "category": "groceries", "card_id": "abcp"},
+  {"id": "txn_014", "date": "2026-03-03", "merchant": "Hulu", "amount": 17.99, "category": "streaming", "card_id": "csp"},
+  {"id": "txn_015", "date": "2026-03-05", "merchant": "Shell Gas", "amount": 55.00, "category": "gas", "card_id": "cff"}
+]

@@ -1,0 +1,28 @@
+{
+  "id": "csp",
+  "name": "Chase Sapphire Preferred",
+  "issuer": "Chase",
+  "network": "visa",
+  "annual_fee": 95.0,
+  "point_value_cents": 1.25,
+  "base_rate": 1.0,
+  "reward_rates": [
+    {"category": "travel", "multiplier": 3.0},
+    {"category": "dining", "multiplier": 3.0},
+    {"category": "online_shopping", "multiplier": 1.0},
+    {"category": "streaming", "multiplier": 3.0}
+  ],
+  "perks": [
+    {
+      "name": "Travel Credit",
+      "description": "$50 annual hotel credit via Chase Travel",
+      "annual_value_estimate": 50.0
+    },
+    {
+      "name": "Trip Cancellation Insurance",
+      "description": "Up to $10,000 per person for trip cancellation/interruption",
+      "annual_value_estimate": 0.0
+    }
+  ],
+  "sign_up_bonus": null
+}

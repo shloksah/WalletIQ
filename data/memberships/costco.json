@@ -1,0 +1,27 @@
+{
+  "id": "mem_costco",
+  "name": "Costco Gold Star",
+  "provider": "Costco",
+  "annual_cost": 65.0,
+  "benefits": [
+    {
+      "name": "Warehouse Access",
+      "description": "Access to Costco warehouse pricing on groceries, electronics, etc.",
+      "annual_value_estimate": 600.0,
+      "category": "groceries"
+    },
+    {
+      "name": "Costco Gas",
+      "description": "Discounted gas, typically $0.20-$0.40/gal cheaper",
+      "annual_value_estimate": 180.0,
+      "category": "gas"
+    },
+    {
+      "name": "Costco Travel",
+      "description": "Discounted vacation packages, rental cars, and hotels",
+      "annual_value_estimate": 200.0,
+      "category": "travel"
+    }
+  ],
+  "linked_card_id": null
+}

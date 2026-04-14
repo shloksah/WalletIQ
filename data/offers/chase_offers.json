@@ -1,0 +1,28 @@
+[
+  {
+    "id": "offer_united_5pct",
+    "card_id": "csp",
+    "merchant": "United Airlines",
+    "description": "Earn 5% back on United Airlines purchases",
+    "cashback_percent": 5.0,
+    "bonus_points": null,
+    "min_spend": null,
+    "max_reward": 15.0,
+    "start_date": "2026-03-01",
+    "end_date": "2026-06-30",
+    "activated": true
+  },
+  {
+    "id": "offer_costco_10pct",
+    "card_id": "cff",
+    "merchant": "Costco.com",
+    "description": "Earn 10% back on Costco.com purchases",
+    "cashback_percent": 10.0,
+    "bonus_points": null,
+    "min_spend": null,
+    "max_reward": 20.0,
+    "start_date": "2026-02-15",
+    "end_date": "2026-04-15",
+    "activated": false
+  }
+]

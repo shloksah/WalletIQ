@@ -1,0 +1,27 @@
+{
+  "id": "mem_united",
+  "name": "United MileagePlus Explorer Card Perks",
+  "provider": "United Airlines",
+  "annual_cost": 0.0,
+  "benefits": [
+    {
+      "name": "Free Checked Bag",
+      "description": "First checked bag free for cardholder + 1 companion on same reservation",
+      "annual_value_estimate": 140.0,
+      "category": "travel"
+    },
+    {
+      "name": "Priority Boarding",
+      "description": "Group 2 boarding on United flights",
+      "annual_value_estimate": 0.0,
+      "category": "travel"
+    },
+    {
+      "name": "United Shopping Portal",
+      "description": "Bonus miles through United's shopping portal (varies by retailer)",
+      "annual_value_estimate": 50.0,
+      "category": "online_shopping"
+    }
+  ],
+  "linked_card_id": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cff",
+  "name": "Chase Freedom Flex",
+  "issuer": "Chase",
+  "network": "mastercard",
+  "annual_fee": 0.0,
+  "point_value_cents": 1.0,
+  "base_rate": 1.0,
+  "reward_rates": [
+    {"category": "dining", "multiplier": 3.0},
+    {"category": "drugstores", "multiplier": 3.0},
+    {"category": "travel", "multiplier": 5.0, "is_rotating": false},
+    {"category": "gas", "multiplier": 5.0, "is_rotating": true, "active_quarter": 1}
+  ],
+  "perks": [],
+  "sign_up_bonus": null
+}

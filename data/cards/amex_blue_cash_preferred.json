@@ -1,0 +1,23 @@
+{
+  "id": "abcp",
+  "name": "Amex Blue Cash Preferred",
+  "issuer": "American Express",
+  "network": "amex",
+  "annual_fee": 95.0,
+  "point_value_cents": 1.0,
+  "base_rate": 1.0,
+  "reward_rates": [
+    {"category": "groceries", "multiplier": 6.0},
+    {"category": "streaming", "multiplier": 6.0},
+    {"category": "transit", "multiplier": 3.0},
+    {"category": "gas", "multiplier": 3.0}
+  ],
+  "perks": [
+    {
+      "name": "Disney Bundle Credit",
+      "description": "$7/mo credit toward Disney Bundle (Disney+, Hulu, ESPN+)",
+      "annual_value_estimate": 84.0
+    }
+  ],
+  "sign_up_bonus": null
+}
